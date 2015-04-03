@@ -2,7 +2,7 @@
 
 #### CentOS / Redhat 
     yum -y install wget screen
-    wget http://downloads.linuxeye.com/lnmp/lnmp.tar.gz
+    wget http://mirrors.linuxeye.com/lnmp.tar.gz
     tar xzf lnmp.tar.gz && cd lnmp
     chmod +x install.sh
     screen -S lnmp
@@ -10,7 +10,7 @@
 
 #### Debian / Ubuntu
     apt-get -y install wget screen
-    wget http://downloads.linuxeye.com/lnmp/lnmp.tar.gz
+    wget http://mirrors.linuxeye.com/lnmp.tar.gz
     tar xzf lnmp.tar.gz && cd lnmp
     chmod +x install.sh  
     screen -S lnmp
